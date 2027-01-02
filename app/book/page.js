@@ -98,7 +98,7 @@ export default function Book() {
         <div className="msg err">The shop is closed on Sundays. Pick Monday to Saturday.</div>
       ) : (
         <>
-          <p>Green is free. Grey is taken or already past. Pick a slot to see the price.{type === "full_day" && " A full day covers the whole 10 AM to 6 PM shift."}</p>
+          <p>Gold is free. Grey is taken or already past. Pick a slot to see the price.{type === "full_day" && " A full day covers the whole 10 AM to 6 PM shift."}</p>
           <div className="gridwrap">
             <table className="grid">
               <thead>

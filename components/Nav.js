@@ -18,7 +18,6 @@ export default function Nav() {
   }, [user]);
   return (
     <>
-      <div className="pole" />
       <nav>
         <Link className="brand" href="/">{SHOP.name}</Link>
         <Link href="/book">Book a chair</Link>
